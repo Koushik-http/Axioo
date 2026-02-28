@@ -10,9 +10,9 @@ const HeroSection = () => {
         <img
           src={heroBg}
           alt="Abstract emerald background"
-          className="h-full w-full object-cover opacity-40"
+          className="h-full w-full object-cover opacity-70"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/50 to-background" />
       </div>
 
       {/* Grid overlay */}
@@ -34,7 +34,7 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
-            className="font-heading text-5xl sm:text-6xl lg:text-8xl font-bold leading-[0.95] tracking-tight mb-8"
+            className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1] tracking-tight mb-8"
           >
             We invest in
             <br />
