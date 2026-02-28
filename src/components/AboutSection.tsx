@@ -15,16 +15,20 @@ const AboutSection = () => {
             <h2 className="font-heading text-4xl lg:text-6xl font-bold mb-6">
               Built on <span className="text-gradient">conviction.</span>
             </h2>
+
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              Founded in 2015, Axioo has grown from a focused seed fund to one of the most
-              active multi-stage investment firms. We combine deep sector expertise with
-              operational support to help portfolio companies navigate from inception to IPO.
+              Founded in 2026, Axioo is an emerging venture capital and private
+              equity firm focused on partnering with ambitious founders building
+              scalable, high-impact businesses. We combine disciplined capital
+              allocation with long-term strategic support to help companies
+              move from early traction to sustainable growth.
             </p>
+
             <div className="space-y-6">
               {[
-                { icon: Target, text: "Sector-focused investment strategy across AI, cleantech, and biotech" },
-                { icon: Users, text: "Dedicated operating partners embedded with portfolio companies" },
-                { icon: Lightbulb, text: "Global network of 500+ LPs, advisors, and industry leaders" },
+                { icon: Target, text: "Focused on high-growth early-stage and growth-stage opportunities" },
+                { icon: Users, text: "Founder-first approach with hands-on strategic guidance" },
+                { icon: Lightbulb, text: "Long-term capital aligned with visionary entrepreneurs" },
               ].map((item, i) => (
                 <motion.div
                   key={i}
@@ -54,9 +58,11 @@ const AboutSection = () => {
               <div className="absolute inset-0 bg-grid opacity-30" />
               <div className="relative text-center p-10">
                 <div className="font-heading text-8xl font-bold text-gradient mb-4">A</div>
-                <div className="text-muted-foreground text-sm uppercase tracking-[0.3em]">Since 2015</div>
+                <div className="text-muted-foreground text-sm uppercase tracking-[0.3em]">
+                  Since 2026
+                </div>
               </div>
-              {/* Animated glow orb */}
+
               <div className="absolute -bottom-20 -right-20 w-60 h-60 rounded-full bg-primary/10 blur-3xl animate-pulse-glow" />
             </div>
           </motion.div>

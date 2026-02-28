@@ -4,18 +4,21 @@ import { Zap, Shield, Globe } from "lucide-react";
 const pillars = [
   {
     icon: Zap,
-    title: "Disruptive Technology",
-    description: "We seek companies leveraging breakthrough technology to redefine markets and create new categories.",
+    title: "Early Conviction",
+    description:
+      "We back bold founders at the earliest stages, investing before consensus and supporting vision long before validation.",
   },
   {
     icon: Shield,
-    title: "Resilient Foundations",
-    description: "Strong unit economics, defensible moats, and teams with deep domain expertise drive our decisions.",
+    title: "Founder Partnership",
+    description:
+      "Beyond capital, we provide strategic guidance, operational support, and long-term alignment to help founders navigate growth with confidence.",
   },
   {
     icon: Globe,
-    title: "Global Scale",
-    description: "We invest in businesses designed to scale across borders, addressing universal problems with local precision.",
+    title: "Scalable Ambition",
+    description:
+      "We invest in companies solving meaningful problems with scalable models designed to expand across markets and industries.",
   },
 ];
 

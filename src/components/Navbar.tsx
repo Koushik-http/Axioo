@@ -14,7 +14,7 @@ const Navbar = () => {
           <span className="text-gradient">AXIOO</span>
         </a>
         <div className="hidden md:flex items-center gap-10">
-          {["Portfolio", "Thesis", "About", "Contact"].map((item) => (
+          {["Thesis", "About", "Contact"].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase()}`}

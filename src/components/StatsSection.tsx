@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: "$2.4B+", label: "Assets Under Management" },
-  { value: "120+", label: "Portfolio Companies" },
-  { value: "18", label: "Unicorns Created" },
-  { value: "35+", label: "Countries Reached" },
+  { value: "0", label: "Assets Under Management" },
+  { value: "0", label: "Portfolio Companies" },
+  { value: "0", label: "Unicorns Created" },
+  { value: "0", label: "Countries Reached" },
 ];
 
 const StatsSection = () => {
